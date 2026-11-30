@@ -79,118 +79,6 @@
     ],
     "items": [
       {
-        "id": "iti-graduation-bi",
-        "title": "ITI Graduation Project - Full-Stack BI System",
-        "category": "data-analytics",
-        "featured": true,
-        "thumbnail": "assets/projects/iti/Dashboard example.png",
-        "images": [
-          "assets/projects/iti/ERD.png",
-          "assets/projects/iti/Diagram.png", 
-          "assets/projects/iti/DWH_Diagram.png",
-          "assets/projects/iti/Report example.png",
-          "assets/projects/iti/dashboard 1.png",
-          "assets/projects/iti/dashboard 2.png",
-          "assets/projects/iti/dashboard 3.png",
-          "assets/projects/iti/dashboard 4.png"
-        ],
-        "tags": ["Power BI", "SQL Server", "Tableau", "SSRS", "Galaxy Schema", "n8n"],
-        "brief": "Led a 5-member team to build a full-stack BI system for a delivery company across 20 dashboards covering profitability, COD risk, and competitor intelligence.",
-        "github": "https://github.com/mazen-alasas/ITI-Graduation-Project/",
-        "demo": "https://app.powerbi.com/view?r=eyJrIjoiMTdlODViZjUtNmIzZS00ZDY5LThiZDMtNDcwNTNmN2M3ZDNiIiwidCI6IjNmNGYyOGVkLTAwNWUtNGI5Ny1hNzJkLWFkNDQ4OWYzMTg1NyJ9",
-        "details": {
-          "overview": "A comprehensive Business Intelligence solution built as part of the ITI Power BI Development program, covering the full data pipeline from raw database design to executive dashboards.",
-          "problem": "A multi-platform delivery company lacked unified visibility into profitability, COD risk, and operational performance across 5 delivery platforms.",
-          "objectives": ["Centralize data from 5 platforms into a single DWH", "Build 20+ dashboards covering KPIs", "Automate COD risk alerts", "Provide competitor intelligence insights"],
-          "dataset": "Real-world delivery company data across multiple platforms",
-          "methodology": "Designed 15-table OLTP database → Galaxy Schema DWH (4 facts, 8 dimensions) → ETL via SSIS → Power BI + Tableau dashboards",
-          "kpis": ["Profitability per region", "COD refusal rate", "Delivery success rate", "Platform-wise revenue"],
-          "insights": ["Reduced COD refusal-related losses by up to 50% through automated n8n alerts", "Identified top-performing regions and underperforming platforms"],
-          "challenges": ["Merging inconsistent data from 5 different platforms", "Designing a scalable Galaxy Schema for multiple fact tables"],
-          "technologies": ["SQL Server", "Power BI", "Tableau", "SSRS", "SSIS", "n8n", "Galaxy Schema"]
-        }
-      },
-      {
-        "id": "tableau-sales",
-        "title": "Business Sales & Profit Analysis - Tableau",
-        "category": "data-analytics",
-        "featured": false,
-        "thumbnail": "assets/projects/tableau-sales/dashboard 1.png",
-        "images": [
-          "assets/projects/tableau-sales/dashboard 1.png",
-          "assets/projects/tableau-sales/dashboard 2.png"
-        ],
-        "tags": ["Tableau", "Sales Analytics", "Data Visualization"],
-        "brief": "Interactive Tableau dashboards tracking sales trends, category performance, and profit insights across business units.",
-        "github": "",
-        "demo": "https://public.tableau.com/app/profile/mazen.alasas/viz/Final_Dashboard_TP/Overview",
-        "details": {
-          "overview": "Tableau-based business intelligence dashboard that provides interactive exploration of sales and profit data.",
-          "problem": "Business managers needed a self-service analytics tool to explore sales trends without relying on static reports.",
-          "objectives": ["Analyze sales trends over time", "Track category performance", "Enable self-service data exploration"],
-          "dataset": "Business sales dataset with time, category, and profit dimensions",
-          "methodology": "Data preparation → Tableau calculated fields → Dashboard design → Insight extraction",
-          "kpis": ["Total Sales", "Profit Margin", "Category Revenue", "Trend Analysis"],
-          "insights": ["Identified seasonal trends in category performance", "Highlighted high-margin vs low-margin product lines"],
-          "challenges": ["Designing intuitive Tableau layouts for executive use"],
-          "technologies": ["Tableau", "Data Visualization", "Business Analytics"]
-        }
-      },
-      {
-        "id": "financial-powerbi",
-        "title": "Financial Performance Power BI Dashboard",
-        "category": "data-analytics",
-        "featured": true,
-        "thumbnail": "assets/projects/financial-bi.png",
-        "images": [
-          "assets/projects/financial/schema.png",
-          "assets/projects/financial/dashboard.png", 
-          "assets/projects/financial/filters.png"
-        ],
-        "tags": ["Power BI", "DAX", "Figma", "KPI Tracking"],
-        "brief": "Interactive Power BI dashboard analyzing revenue, COGS, and profit trends to support executive decision-making.",
-        "github": "",
-        "demo": "https://app.powerbi.com/view?r=eyJrIjoiNTM4NTc5NDYtNTcwOC00YzI1LThjNzYtZmFlZjBmNDJlYWFmIiwidCI6IjNmNGYyOGVkLTAwNWUtNGI5Ny1hNzJkLWFkNDQ4OWYzMTg1NyJ9",
-        "details": {
-          "overview": "An end-to-end financial analytics dashboard that monitors key business performance indicators and highlights profitability trends.",
-          "problem": "Business stakeholders needed clear visibility into financial health — revenue vs. cost dynamics, margin fluctuations, and underperforming periods.",
-          "objectives": ["Track revenue, COGS, and profit over time", "Identify margin fluctuations", "Provide drill-down capability by period and category"],
-          "dataset": "Company financial dataset (revenue, costs, profit by period)",
-          "methodology": "Data ingestion → Power Query cleaning → DAX measures → Figma-designed dashboard layout → Power BI implementation",
-          "kpis": ["Gross Profit Margin", "Net Revenue Growth", "COGS Ratio", "Period-over-Period Change"],
-          "insights": ["Identified seasonal dips in profit margins", "Highlighted periods of underperformance for management action"],
-          "challenges": ["Building dynamic DAX measures for rolling periods", "Designing an intuitive layout for non-technical stakeholders"],
-          "technologies": ["Power BI", "DAX", "Power Query", "Figma", "SQL Server"]
-        }
-      },
-      {
-        "id": "sales-powerbi",
-        "title": "Sales Performance Analysis Dashboard",
-        "category": "data-analytics",
-        "featured": false,
-        "thumbnail": "assets/projects/Sales/sales-bi.png",
-        "images": [
-          "assets/projects/Sales/schema.png",
-          "assets/projects/Sales/dashboard 1.png",
-          "assets/projects/Sales/dashboard 2.png"
-        ],
-        "tags": ["Power BI", "DAX", "Star Schema", "Sales Analytics"],
-        "brief": "Sales analytics using Power BI with star schema data modeling and DAX KPI measures for regional and product performance.",
-        "github": "",
-        "demo": "https://app.powerbi.com/view?r=eyJrIjoiNTM4NTc5NDYtNTcwOC00YzI1LThjNzYtZmFlZjBmNDJlYWFmIiwidCI6IjNmNGYyOGVkLTAwNWUtNGI5Ny1hNzJkLWFkNDQ4OWYzMTg1NyJ9",
-        "details": {
-          "overview": "A comprehensive sales performance analytics solution that enables dynamic filtering and trend analysis across products, regions, and time periods.",
-          "problem": "Sales teams lacked a unified view of performance, making it hard to identify top products and underperforming segments.",
-          "objectives": ["Analyze sales across products and regions", "Build star schema model", "Develop DAX KPI measures"],
-          "dataset": "Multi-dimensional sales dataset with product, region, and time dimensions",
-          "methodology": "Star schema design → Power Query transformation → DAX measures → Interactive dashboard",
-          "kpis": ["Total Revenue", "Growth Rate", "Profitability by Segment", "Regional Performance"],
-          "insights": ["Identified top-performing products by region", "Revealed underperforming segments for strategic action"],
-          "challenges": ["Optimizing DAX for large datasets", "Building intuitive navigation for non-technical users"],
-          "technologies": ["Power BI", "DAX", "Power Query", "Star Schema"]
-        }
-      },
-      {
         "id": "issue-intent",
         "title": "Issue Intent — End-to-End GitHub Issue Classification",
         "category": "machine-learning",
@@ -381,21 +269,21 @@
           "assets/projects/churn/2.png",
           "assets/projects/churn/3.png"
         ],
-        "tags": ["Python", "XGBoost", "Scikit-learn", "Pandas"],
-        "brief": "Compared classifiers on 165K Kaggle banking training records, reporting 86.53% accuracy and 63.38% F1, with individual and CSV-batch Streamlit predictions.",
+        "tags": ["Python", "XGBoost", "Scikit-learn", "Hypothesis Testing", "A/B test", "Pandas"],
+        "brief": "Leakage-free XGBoost pipeline on 165K Kaggle banking records, scoring 0.889 ROC-AUC and 0.888 on the public leaderboard, with Streamlit predictions.",
         "github": "https://github.com/mazen-alasas/Bank-Customer-Churn-ML",
         "demo": "https://bank-customer-churn-ml-ffdj7crpkwfurdxxsgarjk.streamlit.app/",
         "kaggle": "https://www.kaggle.com/code/mazenalasas/bank-churn-binary-classification",
         "details": {
-          "overview": "A bank customer churn classification project based on Kaggle Playground Series S4E1. Compares classical ML models, tunes candidate classifiers, and provides a Streamlit interface for single-customer and downloadable batch CSV predictions.",
+          "overview": "A bank customer churn classification project based on Kaggle Playground Series S4E1. It builds a leakage-free sklearn pipeline with feature engineering, compares classical ML models, tests the tuned model against the baseline with an A/B test, and provides a Streamlit interface showing churn probability, risk band, and top reasons for single-customer and downloadable batch CSV predictions.",
           "problem": "Banks lose significant revenue from churning customers. Early identification enables targeted retention strategies.",
-          "objectives": ["Classify customer churn from banking features","Prepare and compare models using approximately 165K labeled training records","Evaluate predictive performance using accuracy, F1, precision, and recall","Support individual and CSV-batch predictions in Streamlit"],
-          "dataset": "Kaggle Playground Series S4E1 bank customer churn dataset; 165,034 labeled training rows before deduplication, with a separate competition test dataset.",
-          "methodology": "EDA → Duplicate removal and feature encoding → Logistic Regression, Random Forest, KNN, and XGBoost comparison → GridSearchCV tuning → Evaluation → Streamlit single-customer and CSV-batch inference",
-          "kpis": ["Accuracy: 86.53%","F1 score: 63.38%","Precision: 75.47%; Recall: 54.63%","Streamlit individual and downloadable CSV-batch predictions"],
-          "insights": ["Compared Logistic Regression, Random Forest, KNN, and XGBoost on the Kaggle classification task","Supported both manually entered customer features and bulk predictions from uploaded CSV files"],
-          "challenges": ["Preparing and encoding mixed categorical and numerical banking features","Handling class imbalance in churn labels","Keeping input transformations consistent for individual and batch predictions"],
-          "technologies": ["Python","Pandas","NumPy","Scikit-learn","XGBoost","GridSearchCV","Streamlit"]
+          "objectives": ["Classify customer churn from banking features", "Build a leakage-free pipeline with feature engineering on approximately 165K labeled training records", "Evaluate predictive performance using ROC-AUC, PR-AUC, recall, and F1", "Test the tuned model against the baseline with an A/B test", "Support individual and CSV-batch predictions in Streamlit with probability, risk band, and reasons"],
+          "dataset": "Kaggle Playground Series S4E1 bank customer churn dataset; 165,034 labeled training rows before deduplication (164,911 after), churn rate 21.16%, no missing values, with a separate competition test dataset.",
+          "methodology": "EDA → Duplicate removal and feature engineering → Leakage-free pipeline with one-hot encoding and scaling → Logistic Regression, Random Forest, and XGBoost comparison → RandomizedSearchCV tuning → A/B test → Hypothesis testing → Streamlit single-customer and CSV-batch inference",
+          "kpis": ["ROC-AUC: 88.98%", "PR-AUC: 72.70%", "Recall: 79.76%; F1 score: 64.17%", "Kaggle public leaderboard ROC-AUC: 0.88849", "Streamlit probability, risk band, and reasons for single and batch predictions"],
+          "insights": ["Number of products is the strongest churn driver, followed by age, geography (Germany), and inactive membership", "The tuned XGBoost showed no significant gain over the baseline in an A/B test, so the baseline was kept as the final model", "Submitting probabilities instead of hard labels matches the ROC-AUC leaderboard scoring"],
+          "challenges": ["Preparing and encoding mixed categorical and numerical banking features without leakage", "Handling class imbalance in churn labels (21.16% churn rate)", "Keeping input transformations consistent for individual and batch predictions", "Deciding between the baseline and tuned models with a proper statistical test"],
+          "technologies": ["Python", "Pandas", "NumPy", "Scikit-learn", "XGBoost", "RandomizedSearchCV", "Streamlit"]
         }
       },
       {
@@ -421,6 +309,118 @@
           "insights": ["NEAT evolves both network connections and weights using fitness feedback from the simulation","Each car uses five distance measurements to select among four driving actions","Distance traveled contributes to the fitness assigned to each evolving agent"],
           "challenges": ["Designing a meaningful fitness function", "Balancing exploration vs exploitation in NEAT"],
           "technologies": ["Python", "Pygame", "NEAT Algorithm", "Neural Networks"]
+        }
+      },
+      {
+        "id": "iti-graduation-bi",
+        "title": "ITI Graduation Project - Full-Stack BI System",
+        "category": "data-analytics",
+        "featured": true,
+        "thumbnail": "assets/projects/iti/Dashboard example.png",
+        "images": [
+          "assets/projects/iti/ERD.png",
+          "assets/projects/iti/Diagram.png", 
+          "assets/projects/iti/DWH_Diagram.png",
+          "assets/projects/iti/Report example.png",
+          "assets/projects/iti/dashboard 1.png",
+          "assets/projects/iti/dashboard 2.png",
+          "assets/projects/iti/dashboard 3.png",
+          "assets/projects/iti/dashboard 4.png"
+        ],
+        "tags": ["Power BI", "SQL Server", "Tableau", "SSRS", "Galaxy Schema", "n8n"],
+        "brief": "Led a 5-member team to build a full-stack BI system for a delivery company across 20 dashboards covering profitability, COD risk, and competitor intelligence.",
+        "github": "https://github.com/mazen-alasas/ITI-Graduation-Project/",
+        "demo": "https://app.powerbi.com/view?r=eyJrIjoiMTdlODViZjUtNmIzZS00ZDY5LThiZDMtNDcwNTNmN2M3ZDNiIiwidCI6IjNmNGYyOGVkLTAwNWUtNGI5Ny1hNzJkLWFkNDQ4OWYzMTg1NyJ9",
+        "details": {
+          "overview": "A comprehensive Business Intelligence solution built as part of the ITI Power BI Development program, covering the full data pipeline from raw database design to executive dashboards.",
+          "problem": "A multi-platform delivery company lacked unified visibility into profitability, COD risk, and operational performance across 5 delivery platforms.",
+          "objectives": ["Centralize data from 5 platforms into a single DWH", "Build 20+ dashboards covering KPIs", "Automate COD risk alerts", "Provide competitor intelligence insights"],
+          "dataset": "Real-world delivery company data across multiple platforms",
+          "methodology": "Designed 15-table OLTP database → Galaxy Schema DWH (4 facts, 8 dimensions) → ETL via SSIS → Power BI + Tableau dashboards",
+          "kpis": ["Profitability per region", "COD refusal rate", "Delivery success rate", "Platform-wise revenue"],
+          "insights": ["Reduced COD refusal-related losses by up to 50% through automated n8n alerts", "Identified top-performing regions and underperforming platforms"],
+          "challenges": ["Merging inconsistent data from 5 different platforms", "Designing a scalable Galaxy Schema for multiple fact tables"],
+          "technologies": ["SQL Server", "Power BI", "Tableau", "SSRS", "SSIS", "n8n", "Galaxy Schema"]
+        }
+      },
+      {
+        "id": "tableau-sales",
+        "title": "Business Sales & Profit Analysis - Tableau",
+        "category": "data-analytics",
+        "featured": false,
+        "thumbnail": "assets/projects/tableau-sales/dashboard 1.png",
+        "images": [
+          "assets/projects/tableau-sales/dashboard 1.png",
+          "assets/projects/tableau-sales/dashboard 2.png"
+        ],
+        "tags": ["Tableau", "Sales Analytics", "Data Visualization"],
+        "brief": "Interactive Tableau dashboards tracking sales trends, category performance, and profit insights across business units.",
+        "github": "",
+        "demo": "https://public.tableau.com/app/profile/mazen.alasas/viz/Final_Dashboard_TP/Overview",
+        "details": {
+          "overview": "Tableau-based business intelligence dashboard that provides interactive exploration of sales and profit data.",
+          "problem": "Business managers needed a self-service analytics tool to explore sales trends without relying on static reports.",
+          "objectives": ["Analyze sales trends over time", "Track category performance", "Enable self-service data exploration"],
+          "dataset": "Business sales dataset with time, category, and profit dimensions",
+          "methodology": "Data preparation → Tableau calculated fields → Dashboard design → Insight extraction",
+          "kpis": ["Total Sales", "Profit Margin", "Category Revenue", "Trend Analysis"],
+          "insights": ["Identified seasonal trends in category performance", "Highlighted high-margin vs low-margin product lines"],
+          "challenges": ["Designing intuitive Tableau layouts for executive use"],
+          "technologies": ["Tableau", "Data Visualization", "Business Analytics"]
+        }
+      },
+      {
+        "id": "financial-powerbi",
+        "title": "Financial Performance Power BI Dashboard",
+        "category": "data-analytics",
+        "featured": true,
+        "thumbnail": "assets/projects/financial-bi.png",
+        "images": [
+          "assets/projects/financial/schema.png",
+          "assets/projects/financial/dashboard.png", 
+          "assets/projects/financial/filters.png"
+        ],
+        "tags": ["Power BI", "DAX", "Figma", "KPI Tracking"],
+        "brief": "Interactive Power BI dashboard analyzing revenue, COGS, and profit trends to support executive decision-making.",
+        "github": "",
+        "demo": "https://app.powerbi.com/view?r=eyJrIjoiNTM4NTc5NDYtNTcwOC00YzI1LThjNzYtZmFlZjBmNDJlYWFmIiwidCI6IjNmNGYyOGVkLTAwNWUtNGI5Ny1hNzJkLWFkNDQ4OWYzMTg1NyJ9",
+        "details": {
+          "overview": "An end-to-end financial analytics dashboard that monitors key business performance indicators and highlights profitability trends.",
+          "problem": "Business stakeholders needed clear visibility into financial health — revenue vs. cost dynamics, margin fluctuations, and underperforming periods.",
+          "objectives": ["Track revenue, COGS, and profit over time", "Identify margin fluctuations", "Provide drill-down capability by period and category"],
+          "dataset": "Company financial dataset (revenue, costs, profit by period)",
+          "methodology": "Data ingestion → Power Query cleaning → DAX measures → Figma-designed dashboard layout → Power BI implementation",
+          "kpis": ["Gross Profit Margin", "Net Revenue Growth", "COGS Ratio", "Period-over-Period Change"],
+          "insights": ["Identified seasonal dips in profit margins", "Highlighted periods of underperformance for management action"],
+          "challenges": ["Building dynamic DAX measures for rolling periods", "Designing an intuitive layout for non-technical stakeholders"],
+          "technologies": ["Power BI", "DAX", "Power Query", "Figma", "SQL Server"]
+        }
+      },
+      {
+        "id": "sales-powerbi",
+        "title": "Sales Performance Analysis Dashboard",
+        "category": "data-analytics",
+        "featured": false,
+        "thumbnail": "assets/projects/Sales/sales-bi.png",
+        "images": [
+          "assets/projects/Sales/schema.png",
+          "assets/projects/Sales/dashboard 1.png",
+          "assets/projects/Sales/dashboard 2.png"
+        ],
+        "tags": ["Power BI", "DAX", "Star Schema", "Sales Analytics"],
+        "brief": "Sales analytics using Power BI with star schema data modeling and DAX KPI measures for regional and product performance.",
+        "github": "",
+        "demo": "https://app.powerbi.com/view?r=eyJrIjoiNTM4NTc5NDYtNTcwOC00YzI1LThjNzYtZmFlZjBmNDJlYWFmIiwidCI6IjNmNGYyOGVkLTAwNWUtNGI5Ny1hNzJkLWFkNDQ4OWYzMTg1NyJ9",
+        "details": {
+          "overview": "A comprehensive sales performance analytics solution that enables dynamic filtering and trend analysis across products, regions, and time periods.",
+          "problem": "Sales teams lacked a unified view of performance, making it hard to identify top products and underperforming segments.",
+          "objectives": ["Analyze sales across products and regions", "Build star schema model", "Develop DAX KPI measures"],
+          "dataset": "Multi-dimensional sales dataset with product, region, and time dimensions",
+          "methodology": "Star schema design → Power Query transformation → DAX measures → Interactive dashboard",
+          "kpis": ["Total Revenue", "Growth Rate", "Profitability by Segment", "Regional Performance"],
+          "insights": ["Identified top-performing products by region", "Revealed underperforming segments for strategic action"],
+          "challenges": ["Optimizing DAX for large datasets", "Building intuitive navigation for non-technical users"],
+          "technologies": ["Power BI", "DAX", "Power Query", "Star Schema"]
         }
       },
       {
