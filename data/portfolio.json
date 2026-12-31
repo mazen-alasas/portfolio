@@ -15,7 +15,7 @@
   "stats": [
     { "value": "10+", "label": "Projects Completed" },
     { "value": "12+", "label": "Dashboards Built" },
-    { "value": "8", "label": "Certifications Earned" },
+    { "value": "11", "label": "Certifications Earned" },
     { "value": "2", "label": "Volunteer Activities" }
   ],
   "about": {
@@ -33,6 +33,18 @@
     ]
   },
   "education": [
+    {
+      "institution": "Sprints & ITIDA",
+      "degree": "Train to Hire – Applied AI & GenAI Development",
+      "period": "Dec 2026 – Feb 2027",
+      "location": "Remote",
+      "highlights": [
+        "Building RAG applications and LLM-powered workflows with Python and LangChain, using chains, tools, and retrieval.",
+        "Developing AI agents and multi-agent systems with LangGraph, with a focus on deployment.",
+        "Working in 2-week sprints with live expert sessions and team projects, leading to an Agentic Procure-to-Pay Automation graduation project."
+      ],
+      "type": "training"
+    },
     {
       "institution": "Information Technology Institute (ITI)",
       "degree": "Intensive Training Program (ITP) - Power BI Development",
@@ -59,17 +71,6 @@
     }
   ],
   "experience": [
-    {
-      "company": "CORELIA",
-      "role": "Machine Learning Intern",
-      "period": "Jul 2025 - Sep 2025",
-      "location": "El Maadi, Egypt",
-      "highlights": [
-        "Developed and evaluated machine learning models on real-world datasets, achieving 90%+ accuracy.",
-        "Applied EDA, data preprocessing, feature engineering, and hyperparameter tuning to improve model performance.",
-        "Deployed machine learning models using FastAPI and Streamlit."
-      ]
-    }
   ],
   "projects": {
     "categories": [
@@ -452,7 +453,7 @@
       }
     ]
   },
-  "skills": {
+"skills": {
     "categories": [
       { "id": "machine-learning", "label": "ML & Data Science", "default": true },
       { "id": "data-analytics", "label": "Data Analytics & BI" },
@@ -466,8 +467,8 @@
         "proficiency": 85,
         "level": "Advanced",
         "details": {
-          "data-analytics": ["Pandas & NumPy", "Matplotlib, Seaborn, Plotly", "EDA & Data Cleaning", "Streamlit Dashboards"],
-          "machine-learning": ["Scikit-learn", "XGBoost", "PyTorch", "Transformers", "Pandas", "Model Evaluation"],
+          "data-analytics": ["Pandas & NumPy", "SciPy", "Matplotlib, Seaborn, Plotly", "EDA & Data Cleaning", "Streamlit Dashboards"],
+          "machine-learning": ["Scikit-learn", "XGBoost", "PyTorch", "Transformers", "Pandas", "SciPy", "uv"],
           "software": ["FastAPI", "Flask", "Pytest", "uv", "OOP", "Design Patterns", "SOLID Principles", "Socket Programming"]
         }
       },
@@ -478,7 +479,7 @@
         "proficiency": 75,
         "level": "Intermediate",
         "details": {
-          "machine-learning": ["Scikit-learn", "XGBoost", "Supervised Learning", "Feature Engineering", "Model Evaluation", "Cross-Validation", "Stratified Splitting", "Class Imbalance", "Hyperparameter Tuning"]
+          "machine-learning": ["Scikit-learn", "XGBoost", "Supervised Learning", "Feature Engineering", "Model Evaluation", "Cross-Validation", "Stratified Splitting", "Class Imbalance", "Hyperparameter Tuning", "A/B Testing"]
         }
       },
       {
@@ -488,7 +489,7 @@
         "proficiency": 65,
         "level": "Intermediate",
         "details": {
-          "machine-learning": ["PyTorch", "Neural Networks", "CNNs & TextCNN", "RNNs & LSTMs", "Transformers", "Transfer Learning", "Fine-Tuning", "Gradient Accumulation", "Mixed Precision"]
+          "machine-learning": ["PyTorch", "Neural Networks", "CNNs & TextCNN", "RNNs & LSTMs", "Transformers", "Transfer Learning", "Fine-Tuning", "Gradient Accumulation"]
         }
       },
       {
@@ -502,13 +503,23 @@
         }
       },
       {
+        "name": "LLMs & GenAI",
+        "icon": "✨",
+        "category": ["machine-learning"],
+        "proficiency": 35,
+        "level": "Beginner",
+        "details": {
+          "machine-learning": ["LLMs", "LLM APIs", "Prompt Engineering", "LangChain", "LangGraph", "RAG", "MCP"]
+        }
+      },
+      {
         "name": "Computer Vision",
         "icon": "👁️",
         "category": ["machine-learning"],
         "proficiency": 65,
         "level": "Intermediate",
         "details": {
-          "machine-learning": ["YOLOv11 Object Detection", "OpenCV", "Face Recognition (dlib)", "Real-time Detection on Edge Devices", "Raspberry Pi Deployment", "ONNX Export"]
+          "machine-learning": ["YOLOv11 Object Detection", "OpenCV", "Face Recognition (dlib)", "Real-time Detection on Edge Devices", "Raspberry Pi Deployment", "ONNX Export", "Image Processing"]
         }
       },
       {
@@ -598,6 +609,30 @@
     ]
   },
   "certifications": [
+    {
+      "title": "Natural Language Processing in Python",
+      "issuer": "LinkedIn",
+      "date": "2026",
+      "link": "https://www.linkedin.com/learning/certificates/04e346362a9be9425880e37e9bb03e1b6698e793612df5273b56ea262e339913",
+      "image": "assets/certifications/nlp_linkedin.jpeg",
+      "skills": ["NLP", "Python", "Transformers", "LLMs"]
+    },
+    {
+      "title": "McKinsey.Org Forward Program",
+      "issuer": "McKinsey & Company",
+      "date": "2026",
+      "link": "https://www.credly.com/badges/96988702-b5ab-4a45-910d-75c46fbc0ed3/public_url",
+      "image": "assets/certifications/forward.jpeg",
+      "skills": ["Communication", "Leadership", "Problem Solving"]
+    },
+    {
+      "title": "Deep Learning Specialization",
+      "issuer": "DeepLearning.AI - Coursera",
+      "date": "2026",
+      "link": "https://coursera.org/share/63e32551b25aea100f945603e7732e99",
+      "image": "assets/certifications/Deep Learning - Coursera.png",
+      "skills": ["AI", "Machine Learning", "Microsoft Azure"]
+    },
     {
       "title": "Google Data Analytics",
       "issuer": "Coursera & Google",
