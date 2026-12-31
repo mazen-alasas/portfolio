@@ -191,7 +191,6 @@ button { cursor: pointer; border: none; background: none; font-family: inherit; 
 
 /* ===== HERO ===== */
 .hero {
-  min-height: 100vh;
   background: var(--hero-bg);
   position: relative;
   display: flex;

@@ -12,7 +12,7 @@ async function loadData() {
 function init() {
   renderHero();
   renderStats();
-  renderAbout();
+  // renderAbout();
   renderSkills();
   renderProjects();
   renderExpEdu();
